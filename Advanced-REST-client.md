@@ -19,7 +19,6 @@ For at lave en bruger skal følgende parametre fyldes ud:
 * gender
 * major
 * semester: (dette er en integer og skal ikke stå i " ") 
-![](https://imgur.com/OPCI4hz)
 
 **Create event:**
 
