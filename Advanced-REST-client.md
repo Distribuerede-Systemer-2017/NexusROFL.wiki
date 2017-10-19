@@ -1,0 +1,47 @@
+**Body content type:** application/json
+**Editor view:** Text input
+Da der ikke er lavet et interface endnu, bruges Advanced REST client til at teste forskellige inputs. Følgende post metoder testes således:
+
+# Post
+
+**Create user:**
+Request url: http://localhost:8080/api/users
+For at lave en bruger skal følgende parametre fyldes ud:
+* password
+* firstName
+* lastName
+* email
+* description
+* gender
+* major
+* semester: (dette er en integer og skal ikke stå i " ") 
+
+**Create event:**
+Request url: http://localhost:8080/api/events
+For at lave et event skal følgende parametre fyldes ud:
+
+* owner_id: (integer)
+* title 
+* startDate: år:måned:dag 00:00:00
+* endDate: år:måned:dag 00:00:00
+* description
+
+**Create post**
+Request url: http://localhost:8080/api/posts
+Et post kan laves på 3 forskellige måder:
+1. Som opslag (intet event id eller parent id)
+Her udfyldes følgende parametre:
+* owner (integer)
+* content (selve teksten)
+
+2. Som kommentar til et event (bruger event id, ikke parent id)
+Her udfyldes følgende parametre:
+* owner (integer)
+* content (selve teksten)
+* event (eventets id - integer)
+
+3. Som svar til en kommentar (bruger parent id)
+* owner (integer)
+* content (selve teksten)
+* parent (postets id - integer)
+
