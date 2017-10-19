@@ -6,7 +6,7 @@ Da der ikke er lavet et interface endnu, bruges Advanced REST client til at test
 
 # POST
 
-## **Create user:**
+## **Create user**
 
 Request url: http://localhost:8080/api/users
 
@@ -20,7 +20,7 @@ For at lave en bruger skal følgende parametre fyldes ud:
 * major
 * semester: (dette er en integer og skal ikke stå i " ") 
 
-## **Create event:**
+## **Create event**
 
 Request url: http://localhost:8080/api/events
 
