@@ -53,3 +53,7 @@ Her udfyldes følgende parametre:
 * content (selve teksten)
 * parent (postets id - integer)
 
+**Subscribe to event**
+
+Request url: http://localhost:8080/api/events/subscribe
+
