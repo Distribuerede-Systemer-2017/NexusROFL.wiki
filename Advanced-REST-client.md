@@ -28,8 +28,8 @@ For at lave et event skal følgende parametre fyldes ud:
 
 * owner_id: (integer)
 * title 
-* startDate: "år:måned:dag 00:00:00"
-* endDate: "år:måned:dag 00:00:00"
+* startDate: "år-måned-dag 00:00:00" (skal oprettes på eller efter nuværende tidspunkt)
+* endDate: "år-måned-dag 00:00:00" (skal oprettes på eller efter nuværende tidspunkt)
 * description
 
 ## **Create post**
