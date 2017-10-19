@@ -4,7 +4,7 @@
 
 Da der ikke er lavet et interface endnu, bruges Advanced REST client til at teste forskellige inputs. Følgende post metoder testes således:
 
-# Post
+# POST
 
 **Create user:**
 
