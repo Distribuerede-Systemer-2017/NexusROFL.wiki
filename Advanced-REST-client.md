@@ -2,7 +2,7 @@
 
 **Editor view:** Text input
 
-Da der ikke er lavet et interface endnu, bruges Advanced REST client til at teste forskellige inputs. Følgende post metoder testes således:
+Da der ikke er lavet et interface endnu, bruges Advanced REST client til at teste forskellige inputs. For at Advanced REST client skal virke, skal serveren køre. Følgende post metoder testes således:
 
 # POST
 
