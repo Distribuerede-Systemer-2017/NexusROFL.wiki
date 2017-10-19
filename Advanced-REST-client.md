@@ -17,7 +17,9 @@ For at lave en bruger skal følgende parametre fyldes ud:
 * semester: (dette er en integer og skal ikke stå i " ") 
 
 **Create event:**
+
 Request url: http://localhost:8080/api/events
+
 For at lave et event skal følgende parametre fyldes ud:
 
 * owner_id: (integer)
