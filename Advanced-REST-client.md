@@ -20,6 +20,8 @@ For at lave en bruger skal følgende parametre fyldes ud:
 * major
 * semester: (dette er en integer og skal ikke stå i " ") 
 
+![](https://github.com/Distribuerede-Systemer-2017/NexusROFL/blob/master/Project%20Mangement/Billeder%20advanced%20REST%20client/Create%20name.png?raw=true)
+
 ## **Create event**
 
 Request url: http://localhost:8080/api/events
@@ -32,6 +34,8 @@ For at lave et event skal følgende parametre fyldes ud:
 * endDate: "år-måned-dag 00:00:00" (skal oprettes på eller efter nuværende tidspunkt)
 * description
 
+![](https://github.com/Distribuerede-Systemer-2017/NexusROFL/blob/master/Project%20Mangement/Billeder%20advanced%20REST%20client/Create%20event.png?raw=true)
+
 ## **Create post**
 
 Request url: http://localhost:8080/api/posts
@@ -42,16 +46,22 @@ Her udfyldes følgende parametre:
 * owner (integer)
 * content (selve teksten)
 
+![](https://github.com/Distribuerede-Systemer-2017/NexusROFL/blob/master/Project%20Mangement/Billeder%20advanced%20REST%20client/Post.png?raw=true)
+
 2. Som kommentar til et event (bruger event id, ikke parent id).
 Her udfyldes følgende parametre:
 * owner (integer)
 * content (selve teksten)
 * event (eventets id - integer)
 
+![](https://github.com/Distribuerede-Systemer-2017/NexusROFL/blob/master/Project%20Mangement/Billeder%20advanced%20REST%20client/Comment%20to%20event.png?raw=true)
+
 3. Som svar til en kommentar (bruger parent id)
 * owner (integer)
 * content (selve teksten)
 * parent (postets id - integer)
+
+![](https://github.com/Distribuerede-Systemer-2017/NexusROFL/blob/master/Project%20Mangement/Billeder%20advanced%20REST%20client/Comment%20to%20comment.png?raw=true)
 
 ## **Subscribe to event**
 
