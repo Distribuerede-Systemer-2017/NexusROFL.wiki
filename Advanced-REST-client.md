@@ -20,6 +20,8 @@ For at lave en bruger skal følgende parametre fyldes ud:
 * major
 * semester: (dette er en integer og skal ikke stå i " ") 
 
+![](https://github.com/Distribuerede-Systemer-2017/NexusROFL/blob/master/Project%20Mangement/Billeder%20advanced%20REST%20client/Comment%20to%20comment.png?raw=true)
+
 ## **Create event**
 
 Request url: http://localhost:8080/api/events
