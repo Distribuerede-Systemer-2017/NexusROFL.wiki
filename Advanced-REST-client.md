@@ -61,6 +61,6 @@ Subscribe to event bruges når en bruger skal tilmelde sig til et event. Her ska
 
 Følgende parametre skal indtastes:
 * user_id: (integer)
-* event_id (integer)
+* event_id: (integer)
 
 
