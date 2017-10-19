@@ -73,4 +73,4 @@ Følgende parametre skal indtastes:
 * user_id: (integer)
 * event_id: (integer)
 
-
+![](https://github.com/Distribuerede-Systemer-2017/NexusROFL/blob/master/Project%20Mangement/Billeder%20advanced%20REST%20client/Subscribe%20to%20event.png?raw=true)
