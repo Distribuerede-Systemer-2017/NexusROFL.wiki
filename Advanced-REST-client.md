@@ -57,3 +57,10 @@ Her udfyldes følgende parametre:
 
 Request url: http://localhost:8080/api/events/subscribe
 
+Subscribe event bruges, når en bruger skal tilmelde sig til et event. Her skal kun bruges brugerens, der vil tilmelde sig et event, id og id'et på eventet man vil tilmelde sig.
+
+Følgende parametre skal indtastes:
+* user_id: (integer)
+* event_id (integer)
+
+
