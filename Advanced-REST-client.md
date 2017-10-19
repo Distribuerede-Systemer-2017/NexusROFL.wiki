@@ -42,7 +42,7 @@ Her udfyldes følgende parametre:
 * owner (integer)
 * content (selve teksten)
 
-2. Som kommentar til et event (bruger event id, ikke parent id)
+2. Som kommentar til et event (bruger event id, ikke parent id).
 Her udfyldes følgende parametre:
 * owner (integer)
 * content (selve teksten)
@@ -57,7 +57,7 @@ Her udfyldes følgende parametre:
 
 Request url: http://localhost:8080/api/events/subscribe
 
-Subscribe event bruges, når en bruger skal tilmelde sig til et event. Her skal kun bruges brugerens, der vil tilmelde sig et event, id og id'et på eventet man vil tilmelde sig.
+Subscribe to event bruges når en bruger skal tilmelde sig til et event. Her skal kun bruges brugerensid og id'et på eventet man vil tilmelde sig.
 
 Følgende parametre skal indtastes:
 * user_id: (integer)
